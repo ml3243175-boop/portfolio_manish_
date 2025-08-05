@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Manish Lohar | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background: url('maxresdefault.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #7fffd4;
+    }
+
+    nav {
+      background: rgba(0, 0, 0, 0.85);
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #00f0ff;
+      text-decoration: none;
+      font-weight: bold;
+      text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: rgba(0,0,0,0.6);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #00f0ff;
+      text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+    }
+
+    section {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+      background: rgba(0,0,0,0.6);
+      margin-bottom: 2rem;
+      border-radius: 10px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      border-left: 5px solid #00f0ff;
+      padding-left: 1rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      border: 2px solid #00f0ff;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #00f0ff;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #00f0ff, 0 0 40px #00f0ff;
+    }
+
+    iframe {
+      width: 100%;
+      height: 315px;
+      border: none;
+      margin-bottom: 2rem;
+      box-shadow: 0 0 10px #00f0ff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #111;
+      color: #555;
+    }
+
+    a {
+      color: #00f0ff;
+      text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-shadow: 0 0 15px #00f0ff, 0 0 25px #00f0ff;
+    }
+  
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    </style>
+
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#showreels">Showreels</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Manish Lohar<br>3D Modeling & 2D Concept Artist</h1>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Creative 3D Modeling and Texturing & 2D Concept Artist skilled in Blender, Maya, ZBrush, Substance Painter, Photoshop and more. Experienced in modeling, sculpting, texturing, and visual storytelling.</p>
+  </section>
+
+  <section id="showreels">
+    <h2>Showreels</h2>
+    <iframe src="https://drive.google.com/file/d/1lvPKIorahcartM1Mi3GRPiDlLELFIxOx/preview" allowfullscreen></iframe>
+    <iframe src="https://drive.google.com/file/d/1qvRAU8nyOr3i_5pRlciE1onvNDK7y7dx/preview" allowfullscreen></iframe>
+  </section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <p><strong>Name:</strong> Manish Sarjerao Lohar</p>
+    <p><strong>DOB:</strong> 04-05-2003</p>
+    <p><strong>Email:</strong> Manishrhyno01@gmail.com</p>
+    <p><strong>Phone:</strong> 9021997635 / 9022181836</p>
+    <p><strong>ArtStation:</strong> <a href="https://manish25707.artstation.com" target="_blank">manish25707.artstation.com</a></p>
+    <p><strong>Skills:</strong> 3D Modeling (Blender, Maya, ZBrush), Texturing, UV Mapping, Rendering, 2D Concept Art, Substance Painter, Photoshop, Marmoset Toolbag</p>
+    <p><strong>Experience:</strong> Freelance Illustrator at Headfone - Storyboards, backgrounds, characters for scenes (2025)</p>
+    <p><strong>Education:</strong> GD Art (2019–2024), Diploma in 3D Modeling & Texturing (June–Nov 2024)</p>
+  
+    <a class="resume-button" href="manish resume.pdf" target="_blank">View Full Resume (PDF)</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:Manishrhyno01@gmail.com">Manishrhyno01@gmail.com</a></p>
+    <p>Phone: <a href="tel:+919021997635">9021997635</a> / <a href="tel:+919022181836">9022181836</a></p>
+    <p>ArtStation: <a href="https://manish25707.artstation.com" target="_blank">manish25707.artstation.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 Manish Lohar. All Rights Reserved.
+  </footer>
+
+  <script>
+    const faders = document.querySelectorAll('.fade-in');
+    const options = {
+      threshold: 0.1,
+      rootMargin: "0px 0px -50px 0px"
+    };
+
+    const observer = new IntersectionObserver(function(entries, observer) {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, options);
+
+    faders.forEach(fader => {
+      observer.observe(fader);
+    });
+  </script>
+</body>
+
+</html>
